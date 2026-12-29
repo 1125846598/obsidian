@@ -7,3 +7,11 @@
 2026-12-29T12:08:14.978Z service: endpoint=http://127.0.0.1:3080 cmd=pnpm dsh web --port {port}
 2026-12-29T12:08:18.622Z service: endpoint=http://127.0.0.1:3080 cmd=pnpm dsh web --port {port}
 2026-12-29T12:10:41.964Z service: endpoint=http://127.0.0.1:3080 cmd=pnpm dsh web --port {port}
+2026-12-29T12:23:00.958Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-29T12:23:06.829Z preflight admission=ok version=0.4.0-rc.1 level=tested
+2026-12-29T12:23:06.848Z renderFrame endpoint=http://127.0.0.1:3080 token=…2tk&ob=1 ob=true size=420x968 fullRefreshes=0
+2026-12-29T12:23:10.526Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）
+2026-12-29T12:24:24.559Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-29T12:24:27.001Z preflight admission=ok version=0.4.0-rc.1 level=tested
+2026-12-29T12:24:27.012Z renderFrame endpoint=http://127.0.0.1:3080 token=…2tk&ob=1 ob=true size=420x968 fullRefreshes=0
+2026-12-29T12:24:30.899Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）
