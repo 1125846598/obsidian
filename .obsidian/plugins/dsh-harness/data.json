@@ -18,7 +18,7 @@
   "detached": true,
   "readyTimeoutSec": 300,
   "zoom": 0.6,
-  "installDir": "",
+  "installDir": "D:\\tools\\DSH",
   "installUrl": "https://github.com/deepseek-ai/deepseek-harness.git",
   "updateMirrorUrl": "",
   "language": "auto",
@@ -34,5 +34,15 @@
   "updateChannel": "preview",
   "autoCheckUpdates": true,
   "autoCheckIntervalHours": 24,
-  "lastAutoUpdateAtMs": 1798538361344
+  "lastAutoUpdateAtMs": 1798538361344,
+  "nodeRuntime": {
+    "version": "26.15.0",
+    "nodeExe": "C:\\Users\\ljc\\.dsh-obsidian\\node\\v26.15.0\\node.exe",
+    "binDir": "C:\\Users\\ljc\\.dsh-obsidian\\node\\v26.15.0",
+    "npmExe": "C:\\Users\\ljc\\.dsh-obsidian\\node\\v26.15.0\\npm.cmd",
+    "managed": true,
+    "source": "managed",
+    "range": "^24.22.3 || >=26.13.1",
+    "dshVersion": "0.4.0-rc.1"
+  }
 }
