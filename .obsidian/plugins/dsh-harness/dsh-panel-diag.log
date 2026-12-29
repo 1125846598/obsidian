@@ -26,3 +26,7 @@
 2026-12-29T12:45:28.420Z preflight admission=ok version=0.4.0-rc.1 level=tested
 2026-12-29T12:45:28.428Z renderFrame endpoint=http://127.0.0.1:3080 token=…SjU&ob=1 ob=true size=420x464 fullRefreshes=0
 2026-12-29T12:45:30.773Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）
+2026-12-29T13:33:14.131Z fill 3s: total=1 same=0 wrote=1 failed=0 composerFocus=0 paths=[setdraft:1]
+2026-12-29T13:33:18.580Z fill 3s: total=4 same=0 wrote=4 failed=0 composerFocus=0 paths=[setdraft:4]
+2026-12-29T13:33:22.737Z fill 3s: total=3 same=0 wrote=3 failed=0 composerFocus=0 paths=[setdraft:3]
+2026-12-29T13:33:27.336Z fill 3s: total=3 same=0 wrote=3 failed=0 composerFocus=0 paths=[setdraft:3]
